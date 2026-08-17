@@ -208,7 +208,9 @@ class BillCreationNotifier extends StateNotifier<BillCreationState> {
     final trimmed = name.trim();
     if (trimmed.isEmpty) return;
     if (state.people.any(
-        (e) => e.name.toLowerCase() == trimmed.toLowerCase())) return;
+        (e) => e.name.toLowerCase() == trimmed.toLowerCase())) {
+      return;
+    }
 
     final person = PersonModel(
       id: const Uuid().v4(),
@@ -233,7 +235,9 @@ class BillCreationNotifier extends StateNotifier<BillCreationState> {
   void addPersonFromRecent(PersonModel person) {
     if (state.people.any((e) =>
         e.id == person.id ||
-        e.name.toLowerCase() == person.name.toLowerCase())) return;
+        e.name.toLowerCase() == person.name.toLowerCase())) {
+      return;
+    }
 
     final updatedPerson = PersonModel(
       id: person.id,

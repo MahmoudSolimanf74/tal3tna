@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
-import 'package:tal3etna/core/constants/app_constants.dart';
 import 'package:tal3etna/core/localization/app_strings.dart';
 import 'package:tal3etna/core/router/app_routes.dart';
 import 'package:tal3etna/core/theme/app_colors.dart';
@@ -107,7 +106,7 @@ class HomeScreen extends ConsumerWidget {
                     scrollDirection: Axis.horizontal,
                     padding: const EdgeInsets.symmetric(horizontal: 20),
                     itemCount: list.length,
-                    separatorBuilder: (_, __) => const SizedBox(width: 12),
+                    separatorBuilder: (_, _) => const SizedBox(width: 12),
                     itemBuilder: (context, index) {
                       final restaurant = list[index];
                       return RestaurantCard(

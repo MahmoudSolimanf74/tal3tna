@@ -109,7 +109,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                 );
                 await ref.read(settingsRepositoryProvider).saveRecentPerson(updated);
                 ref.invalidate(recentPeopleProvider);
-                if (mounted) Navigator.of(ctx).pop();
+                if (ctx.mounted) Navigator.of(ctx).pop();
               }
             },
             child: const Text('حفظ'),
@@ -327,7 +327,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                         shrinkWrap: true,
                         physics: const BouncingScrollPhysics(),
                         itemCount: people.length,
-                        separatorBuilder: (_, __) => const Divider(height: 1),
+                        separatorBuilder: (_, _) => const Divider(height: 1),
                         itemBuilder: (context, idx) {
                           final person = people[idx];
                           return ListTile(

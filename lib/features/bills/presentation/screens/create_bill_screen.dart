@@ -369,7 +369,7 @@ class _CreateBillScreenState extends ConsumerState<CreateBillScreen> {
                   child: ListView.separated(
                     scrollDirection: Axis.horizontal,
                     itemCount: draft.people.length,
-                    separatorBuilder: (_, __) => const SizedBox(width: 10),
+                    separatorBuilder: (_, _) => const SizedBox(width: 10),
                     itemBuilder: (context, index) {
                       final person = draft.people[index];
                       final isSelected = person.id == draft.selectedPersonId;
@@ -691,7 +691,7 @@ class _CreateBillScreenState extends ConsumerState<CreateBillScreen> {
                           padding: const EdgeInsets.symmetric(
                               horizontal: 20, vertical: 4),
                           itemCount: draft.selectedPersonItems.length,
-                          separatorBuilder: (_, __) =>
+                          separatorBuilder: (_, _) =>
                               const SizedBox(height: 8),
                           itemBuilder: (context, index) {
                             final item = draft.selectedPersonItems[index];

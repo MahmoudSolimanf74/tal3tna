@@ -5,7 +5,6 @@ import 'package:uuid/uuid.dart';
 import 'package:tal3etna/core/constants/app_constants.dart';
 import 'package:tal3etna/core/extensions/context_extensions.dart';
 import 'package:tal3etna/core/localization/app_strings.dart';
-import 'package:tal3etna/core/router/app_routes.dart';
 import 'package:tal3etna/core/theme/app_colors.dart';
 import 'package:tal3etna/core/widgets/app_text_field.dart';
 import 'package:tal3etna/core/widgets/empty_state.dart';
@@ -138,7 +137,7 @@ class _AddRestaurantMenuScreenState extends ConsumerState<AddRestaurantMenuScree
                   : ListView.separated(
                       padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
                       itemCount: draft.menuItems.length,
-                      separatorBuilder: (_, __) => const SizedBox(height: 8),
+                      separatorBuilder: (_, _) => const SizedBox(height: 8),
                       itemBuilder: (context, index) {
                         final item = draft.menuItems[index];
                         return MenuItemTile(

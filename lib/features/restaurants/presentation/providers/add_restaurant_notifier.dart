@@ -1,7 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:tal3etna/features/restaurants/data/models/menu_item_model.dart';
 import 'package:tal3etna/features/settings/data/models/app_settings_model.dart';
-import 'package:tal3etna/features/settings/data/repositories/settings_repository.dart';
 import 'package:tal3etna/shared/providers/repository_providers.dart';
 
 final settingsProvider = FutureProvider<AppSettingsModel>((ref) {

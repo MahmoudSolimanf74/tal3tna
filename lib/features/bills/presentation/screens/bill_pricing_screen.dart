@@ -1,9 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
-import 'package:tal3etna/core/constants/app_constants.dart';
 import 'package:tal3etna/core/extensions/context_extensions.dart';
-import 'package:tal3etna/core/extensions/date_extensions.dart';
 import 'package:tal3etna/core/router/app_routes.dart';
 import 'package:tal3etna/core/theme/app_colors.dart';
 import 'package:tal3etna/features/bills/presentation/providers/bill_creation_notifier.dart';
@@ -140,7 +138,7 @@ class _BillPricingScreenState extends ConsumerState<BillPricingScreen> {
               child: ListView.separated(
                 padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 4),
                 itemCount: uniqueItems.length,
-                separatorBuilder: (_, __) => const SizedBox(height: 12),
+                separatorBuilder: (_, _) => const SizedBox(height: 12),
                 itemBuilder: (context, index) {
                   final item = uniqueItems[index];
                   final controller = _controllers[item.name.toLowerCase()]!;

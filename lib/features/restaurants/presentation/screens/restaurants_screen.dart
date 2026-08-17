@@ -1,10 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
-import 'package:tal3etna/core/extensions/context_extensions.dart';
 import 'package:tal3etna/core/localization/app_strings.dart';
 import 'package:tal3etna/core/router/app_routes.dart';
-import 'package:tal3etna/core/theme/app_colors.dart';
 import 'package:tal3etna/core/widgets/empty_state.dart';
 import 'package:tal3etna/core/widgets/restaurant_card.dart';
 import 'package:tal3etna/features/restaurants/presentation/providers/add_restaurant_notifier.dart';
@@ -47,7 +45,7 @@ class RestaurantsScreen extends ConsumerWidget {
             return ListView.separated(
               padding: const EdgeInsets.all(20),
               itemCount: restaurants.length,
-              separatorBuilder: (_, __) => const SizedBox(height: 12),
+              separatorBuilder: (_, _) => const SizedBox(height: 12),
               itemBuilder: (context, index) {
                 final restaurant = restaurants[index];
                 return RestaurantCard(
